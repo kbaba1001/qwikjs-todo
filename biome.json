@@ -6,7 +6,15 @@
 		"useIgnoreFile": false
 	},
 	"files": {
-		"ignoreUnknown": false
+		"ignoreUnknown": false,
+		"includes": [
+			"**/*.{js,jsx,ts,tsx,json,css,scss,md,mdx}",
+			"**/.biome.json",
+			"!vite.config.ts",
+			"!src/styled-system",
+			"!**/dist",
+			"!**/build"
+		]
 	},
 	"formatter": {
 		"enabled": true,
